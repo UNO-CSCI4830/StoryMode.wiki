@@ -4,7 +4,7 @@ Welcome to the StoryMode wiki!
 
 [Sprint 1 plan](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-1-plan#sprint-1-september---october)
 
-[Sprint 2 plan](url)
+[Sprint 2 plan](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-2-Plan#sprint-2-november---december)
 
 [Weekly meetings](url)
 
