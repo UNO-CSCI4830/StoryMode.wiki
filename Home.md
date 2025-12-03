@@ -8,6 +8,6 @@ Welcome to the StoryMode wiki!
 
 [Weekly meetings](url)
 
-[Sprint retrospective meetings](url)
+[Sprint retrospective meetings](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-Retrospective-Meetings#sprint-retrospective-meetings)
 
 [Product backlog](url)
