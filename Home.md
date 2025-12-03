@@ -10,4 +10,4 @@ Welcome to the StoryMode wiki!
 
 [Sprint retrospective meetings](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-Retrospective-Meetings#sprint-retrospective-meetings)
 
-[Product backlog](url)
+[Product backlog](https://github.com/UNO-CSCI4830/StoryMode/wiki/Product-Backlog#product-backlog)
