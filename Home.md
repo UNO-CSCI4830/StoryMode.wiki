@@ -2,12 +2,12 @@ Welcome to the StoryMode wiki!
 
 # Contents:
 
-Sprint 1 plan: `https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-1-plan#sprint-1-september---october`
+[Sprint 1 plan](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-1-plan#sprint-1-september---october)
 
-Sprint 2 plan: (link)
+[Sprint 2 plan](url)
 
-Weekly meetings: (link)
+[Weekly meetings](url)
 
-Sprint retrospective meetings: (link)
+[Sprint retrospective meetings](url)
 
-Product backlog: (link)
+[Product backlog](url)
