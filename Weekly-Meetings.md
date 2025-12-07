@@ -40,3 +40,63 @@ Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
 Meeting date: September 30, 2025
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Kira
+
+
+Meeting date: October 14, 2025
+================================
+Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
+--------------------------------------------------------------
+Spoke about the Figma group and those who need to be added to the group, etc
+Tim spoke about data tables and where he is at on those and some commented on their ideas for them
+Spoke about logo, going with Judas' low pixel version for the time being
+Spoke about React and how it will be used and our personal experience with it
+GitHub group is up and fully operational
+Spoke about the sprints in said GitHub
+Our backend devs are to start on error log implementation, then moving on to adding a book, then starting a club (the basics for the site to function)
+Get started on React UI, get the framework up and running 
+Data workers are to continue with table construction and integration after frameworks are up and running
+
+
+Meeting date: October 21, 2025
+================================
+Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
+--------------------------------------------------------------
+We have a presentation for our project due on November 6, 2 weeks from now. We need to determine our goals for what we will have completed in time to present.
+To improve communication and help with accountability, we will start having text check-ins twice a week on Sunday and Wednesday afternoons/evenings, where everyone shares an update on what they’re working on/what they are planning. We don’t have to all be actively chatting at the same time, but everyone should try to contribute some sort of update/planning or use it as an opportunity to ask questions or bring up topics to discuss at the next meeting.
+We’ll be using a database hosting service – Microsoft Azure
+
+Meeting date: October 28, 2025
+================================
+Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
+--------------------------------------------------------------
+Meeting Notes: class syllabus for project (bug repository, product backlog, etc.), sprints, scrum meetings, retrospective meetings.
+ Discussed what everyone is working on Frontend/Backend. How we are going to make everything cohesive.
+
+Meeting date: November 4, 2025
+================================
+Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
+--------------------------------------------------------------
+Still to be finished:
+
+Log-in page for front-end
+Parts of frontend and database into docker container
+Hooking up project to live database instead of temporary one
+Integrating login with users on backend 
+Adding books will be integrated into main branch
+
+Meeting date: November 18, 2025
+================================
+Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
+--------------------------------------------------------------
+Check in on group feeling – seems pretty positive
+Sounds like progress is steady all around
+The group is (tentatively) using Pytest for Assignment 3, discuss within subteams for what methods everyone will be writing tests for
+
+Meeting date: December 2, 2025
+================================
+Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
+--------------------------------------------------------------
+Discussed presentation requirements 
+Showed what’s been worked on, progress for implementation 
+Some things still need to be worked on, but may be best to focus on getting what we have integrated (if needed) 
+Discussed peer review
