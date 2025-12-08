@@ -86,7 +86,7 @@ Still to be finished:
 
 Meeting date: November 11, 2025 (7-8 pm)
 =================================
-[SPRINT 1 RETROSPECTIVE](url)
+[SPRINT 1 RETROSPECTIVE](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-Retrospective-Meetings#sprint-retrospective-meetings)
 
 Meeting date: November 18, 2025 (7-8 pm)
 ================================
