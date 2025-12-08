@@ -1,5 +1,7 @@
 # Weekly meetings
 
+# SPRINT 1
+
 Meeting date: September 16, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
@@ -87,6 +89,8 @@ Still to be finished:
 Meeting date: November 11, 2025 (7-8 pm)
 =================================
 [SPRINT 1 RETROSPECTIVE](https://github.com/UNO-CSCI4830/StoryMode/wiki/Sprint-Retrospective-Meetings#sprint-retrospective-meetings)
+
+# SPRINT 2
 
 Meeting date: November 18, 2025 (7-8 pm)
 ================================
