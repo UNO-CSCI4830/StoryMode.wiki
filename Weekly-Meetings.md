@@ -84,6 +84,10 @@ Still to be finished:
 - Integrating login with users on backend 
 - Adding books will be integrated into main branch
 
+Meeting date: November 11, 2025 (7-8 pm)
+=================================
+[SPRINT 1 RETROSPECTIVE](url)
+
 Meeting date: November 18, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
