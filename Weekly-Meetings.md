@@ -1,6 +1,6 @@
 # Weekly meetings
 
-Meeting date: September 16, 2025
+Meeting date: September 16, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 --------------------------------------------------------------
@@ -27,7 +27,7 @@ Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 - Kira also mention being scribe for meetings
 - Contribute individual slide in addition to Judas’ provided slide
 
-Meeting date: September 23, 2025
+Meeting date: September 23, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
 --------------------------------------------------------------------
@@ -37,12 +37,12 @@ Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
 - Debated if a web server is a stakeholder: It is not, but a game server is because it is a critical technology that involves many stakeholders
 - Discussing what is functional and non-functional for requirements
 
-Meeting date: September 30, 2025
+Meeting date: September 30, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Kira
 
 
-Meeting date: October 14, 2025
+Meeting date: October 14, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 --------------------------------------------------------------
@@ -57,7 +57,7 @@ Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 - Data workers are to continue with table construction and integration after frameworks are up and running
 
 
-Meeting date: October 21, 2025
+Meeting date: October 21, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 --------------------------------------------------------------
@@ -65,14 +65,14 @@ Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 - To improve communication and help with accountability, we will start having text check-ins twice a week on Sunday and Wednesday afternoons/evenings, where everyone shares an update on what they’re working on/what they are planning. We don’t have to all be actively chatting at the same time, but everyone should try to contribute some sort of update/planning or use it as an opportunity to ask questions or bring up topics to discuss at the next meeting.
 - We’ll be using a database hosting service – Microsoft Azure
 
-Meeting date: October 28, 2025
+Meeting date: October 28, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
 --------------------------------------------------------------
 - Meeting Notes: class syllabus for project (bug repository, product backlog, etc.), sprints, scrum meetings, retrospective meetings.
 - Discussed what everyone is working on Frontend/Backend. How we are going to make everything cohesive.
 
-Meeting date: November 4, 2025
+Meeting date: November 4, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden, Kira
 --------------------------------------------------------------
@@ -84,7 +84,7 @@ Still to be finished:
 - Integrating login with users on backend 
 - Adding books will be integrated into main branch
 
-Meeting date: November 18, 2025
+Meeting date: November 18, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 --------------------------------------------------------------
@@ -92,7 +92,7 @@ Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 - Sounds like progress is steady all around
 - The group is (tentatively) using Pytest for Assignment 3, discuss within subteams for what methods everyone will be writing tests for
 
-Meeting date: December 2, 2025
+Meeting date: December 2, 2025 (7-8 pm)
 ================================
 Members attended: Judas, Truman, Auggie, Tim, Laurence, Jayden
 --------------------------------------------------------------
