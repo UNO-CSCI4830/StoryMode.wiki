@@ -12,4 +12,4 @@ Welcome to the StoryMode wiki!
 
 [Product backlog](https://github.com/UNO-CSCI4830/StoryMode/wiki/Product-Backlog#product-backlog)
 
-[Bug Managmanet] (https://github.com/UNO-CSCI4830/StoryMode/wiki/Bug-Management-Guide#Bug-Management-Guide)
+[Bug Management](Bug-Management-Guide)
