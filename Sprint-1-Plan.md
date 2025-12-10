@@ -36,3 +36,5 @@ Jayden - Developer & Quality Assurance
 Tim - Developer & Quality Assurance
 
 Auggie - Developer & Quality Assurance
+
+[Sprint 1 Retrospective](https://github.com/UNO-CSCI4830/StoryMode/issues/21)
