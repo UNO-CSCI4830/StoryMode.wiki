@@ -1,4 +1,4 @@
-| FR #     | Description                       | Final Code Link  |
+| FR #     | Description                       | Link             |
 | -------- | --------------------------------- | ---------------- |
 | **FR1**  | Create book club                  | INSERT_LINK_HERE |
 | **FR2**  | Book selection                    | INSERT_LINK_HERE |
