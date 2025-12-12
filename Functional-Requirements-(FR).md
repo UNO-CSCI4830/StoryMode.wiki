@@ -1,11 +1,11 @@
-| FR #     | Description                       | Link             |
-| -------- | --------------------------------- | ---------------- |
-| **FR1**  | Create book club                  | INSERT_LINK_HERE |
-| **FR2**  | Book selection                    | INSERT_LINK_HERE |
+| FR #     | Description                       | Link                   |
+| -------- | --------------------------------- | ---------------------- |
+| **FR1**  | Create book club                  | backend/app/schemas.py |
+| **FR2**  | Book selection                    | backend/app/schemas.py |
 | **FR3**  | Track Reading Progress            | INSERT_LINK_HERE |
 | **FR4**  | Communicate with users            | INSERT_LINK_HERE |
 | **FR5**  | Add books to database             | INSERT_LINK_HERE |
-| **FR6**  | Access book club                  | INSERT_LINK_HERE |
+| **FR6**  | Access book club                  | backend/app/schemas.py |
 | **FR7**  | Responsive UI                     | INSERT_LINK_HERE |
 | **FR8**  | Privacy                           | INSERT_LINK_HERE |
 | **FR9**  | Accessibility                     | INSERT_LINK_HERE |
