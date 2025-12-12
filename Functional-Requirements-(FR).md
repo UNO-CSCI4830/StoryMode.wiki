@@ -7,7 +7,7 @@
 | **FR5**  | Add books to database             | database/app.py             |
 | **FR6**  | Access book club                  | backend/app/schemas.py      |
 | **FR7**  | Responsive UI                     | src/index.css               |
-| **FR8**  | Privacy                           | INSERT_LINK_HERE            |
+| **FR8**  | Privacy                           | backend/app/models.py       |
 | **FR9**  | Accessibility                     | INSERT_LINK_HERE            |
 | **FR10** | Admin PIN                         | INSERT_LINK_HERE            |
 | **FR11** | Caching                           | INSERT_LINK_HERE            |
