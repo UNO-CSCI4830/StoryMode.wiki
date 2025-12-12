@@ -1,10 +1,10 @@
 | **NFR #** | **Requirement**   |  Link                        | 
 | --------- | ----------------- | ---------------------------- |
-| NFR1      | Enjoyable to use  | *(insert link)*              |
+| NFR1      | Enjoyable to use  | *src/App.jsx*                |
 | NFR2      | Scalability       | *database/app.py*            |
 | NFR3      | Throughput        | *backend/app/main.py*        |
 | NFR4      | Security          | *backend/tests/test_login.py*|
 | NFR5      | Maintainability   | *backend/app/models.py*      |
 | NFR6      | Latency migration | *database/app.py*            |
-| NFR7      | Exposure          | *(insert link)*              |
+| NFR7      | Exposure          | *README.md*                  |
 
