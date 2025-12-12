@@ -4,7 +4,7 @@
 | **FR2**  | Book selection                    | backend/app/schemas.py |
 | **FR3**  | Track Reading Progress            | INSERT_LINK_HERE |
 | **FR4**  | Communicate with users            | INSERT_LINK_HERE |
-| **FR5**  | Add books to database             | INSERT_LINK_HERE |
+| **FR5**  | Add books to database             | database/app.py        |
 | **FR6**  | Access book club                  | backend/app/schemas.py |
 | **FR7**  | Responsive UI                     | INSERT_LINK_HERE |
 | **FR8**  | Privacy                           | INSERT_LINK_HERE |
