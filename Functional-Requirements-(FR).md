@@ -2,7 +2,7 @@
 | -------- | --------------------------------- | --------------------------- |
 | **FR1**  | Create book club                  | backend/app/schemas.py      |
 | **FR2**  | Book selection                    | backend/app/schemas.py      |
-| **FR3**  | Track Reading Progress            | INSERT_LINK_HERE            |
+| **FR3**  | Track Reading Progress            | backend/app/models.py       |
 | **FR4**  | Communicate with users            | backend/tests/test_login.py |
 | **FR5**  | Add books to database             | database/app.py             |
 | **FR6**  | Access book club                  | backend/app/schemas.py      |
